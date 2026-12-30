@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Titan Fitness in Motera, Ahmedabad, and find directions to the gym.">
+  <title>Contact | Titan Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html">Titan <span>Fitness</span></a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="why-to-join.html">Why to join</a><a href="contact.html" aria-current="page">Contact</a></div>
+  </nav></header>
+  <main>
+    <section class="page-hero"><div class="wrap">
+      <p class="eyebrow">We’re easy to find</p>
+      <h1>Contact Titan</h1>
+      <p class="page-lead">Questions about visiting or memberships? Call us, prepare a message, or get directions to the gym in Motera.</p>
+    </div></section>
+    <section class="page-section"><div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <p class="eyebrow">Send an enquiry</p>
+          <h2>Let’s get you moving</h2>
+          <form class="contact-form" id="contact-form">
+            <div class="form-field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="form-field"><label for="phone">Your phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="form-field"><label for="message">How can we help?</label><textarea id="message" name="message" required></textarea></div>
+            <button class="button" type="submit">Continue by text message</button>
+            <p class="form-note">This opens your device’s messaging app with your enquiry addressed to Titan Fitness. This website does not store or submit the form.</p>
+          </form>
+        </div>
+        <aside class="address-card">
+          <p class="eyebrow">Visit us</p>
+          <h2>Titan Fitness</h2>
+          <p>North Plaza, 4D<br>Motera, Ahmedabad, Gujarat</p>
+          <p><a href="tel:+919313439221">+91 93134 39221</a></p>
+          <div class="hours"><strong>Opening hours</strong><span>6:00 AM – 11:00 PM</span></div>
+          <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Titan+Fitness%2C+North+Plaza+4D%2C+Motera%2C+Ahmedabad" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+        </aside>
+      </div>
+      <div class="location-grid">
+        <div><p class="eyebrow">Find your way</p><h2>Meet us in Motera</h2><p class="page-lead">North Plaza, 4D, Motera, Ahmedabad.</p></div>
+        <iframe class="map-frame" title="Map showing North Plaza, Motera, Ahmedabad" src="https://maps.google.com/maps?q=North%20Plaza%204D%20Motera%20Ahmedabad&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-row">
+    <div><p class="footer-brand">Titan Fitness</p><p class="footer-meta">North Plaza, 4D, Motera, Ahmedabad · <a href="tel:+919313439221">93134 39221</a></p></div>
+    <nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="why-to-join.html">Why to join</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></nav>
+  </div></footer>
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const message = [
+        "Titan Fitness enquiry",
+        "Name: " + form.elements.name.value.trim(),
+        "Phone: " + form.elements.phone.value.trim(),
+        "Message: " + form.elements.message.value.trim()
+      ].join("\n");
+      window.location.href = "sms:+919313439221?body=" + encodeURIComponent(message);
+    });
+  </script>
+</body>
+</html>
