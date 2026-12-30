@@ -19,7 +19,7 @@
     <section class="page-hero"><div class="wrap">
       <p class="eyebrow">We’re easy to find</p>
       <h1>Contact Titan</h1>
-      <p class="page-lead">Questions about visiting or memberships? Call us, prepare a message, or get directions to the gym in Motera.</p>
+      <p class="page-lead">Questions about visiting or memberships? Message us on WhatsApp or get directions to the gym in Motera.</p>
     </div></section>
     <section class="page-section"><div class="wrap">
       <div class="contact-grid">
@@ -30,15 +30,15 @@
             <div class="form-field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
             <div class="form-field"><label for="phone">Your phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
             <div class="form-field"><label for="message">How can we help?</label><textarea id="message" name="message" required></textarea></div>
-            <button class="button" type="submit">Continue by text message</button>
-            <p class="form-note">This opens your device’s messaging app with your enquiry addressed to Titan Fitness. This website does not store or submit the form.</p>
+            <button class="button" type="submit">Continue on WhatsApp</button>
+            <p class="form-note">This opens WhatsApp with your enquiry addressed to Titan Fitness. This website does not store or submit the form.</p>
           </form>
         </div>
         <aside class="address-card">
           <p class="eyebrow">Visit us</p>
           <h2>Titan Fitness</h2>
           <p>North Plaza, 4D<br>Motera, Ahmedabad, Gujarat</p>
-          <p><a href="tel:+919313439221">+91 93134 39221</a></p>
+          <p><a href="https://wa.me/919313439221" target="_blank" rel="noopener noreferrer" aria-label="Message Titan Fitness on WhatsApp at +91 93134 39221">WhatsApp: +91 93134 39221</a></p>
           <div class="hours"><strong>Opening hours</strong><span>6:00 AM – 11:00 PM</span></div>
           <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Titan+Fitness%2C+North+Plaza+4D%2C+Motera%2C+Ahmedabad" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
         </aside>
@@ -63,7 +63,7 @@
         "Phone: " + form.elements.phone.value.trim(),
         "Message: " + form.elements.message.value.trim()
       ].join("\n");
-      window.location.href = "sms:+919313439221?body=" + encodeURIComponent(message);
+      window.location.href = "https://wa.me/919313439221?text=" + encodeURIComponent(message);
     });
   </script>
 </body>
